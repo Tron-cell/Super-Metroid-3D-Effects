@@ -10,9 +10,9 @@ Get the file for your system from the [latest release](https://github.com/Tron-c
 
 | System | File |
 |---|---|
-| Windows | `Super-Metroid-3D-Effects-1.0-Windows.zip` |
-| Linux | `Super-Metroid-3D-Effects-1.0-Linux.tar.gz` |
-| Android | `Super-Metroid-3D-Effects-1.0-Android.apk` |
+| Windows | `Super-Metroid-3D-Effects-1.1-Windows.zip` |
+| Linux | `Super-Metroid-3D-Effects-1.1-Linux.tar.gz` |
+| Android | `Super-Metroid-3D-Effects-1.1-Android.apk` |
 
 ## You need
 
@@ -84,9 +84,9 @@ On a computer, press **F1** or **Esc** for the menu and **F11** for full screen.
 - **Nintendo Switch Pro** controllers and those that act like one.
 - **More than 1000 others** on Windows and Linux, such as 8BitDo, Logitech and many simple USB gamepads: it has a list of where their buttons are, made by the [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB) community. One that isn't in the list is tried with the usual order.
 
-Only a PlayStation 4 controller on a cable has been tried on real hardware so far; the rest follows how those controllers are known to work. If a button is in the wrong place, choose **Set up buttons** in the menu. If a controller has a switch for it, X or XInput is the safest choice. A controller that isn't noticed at all: please open an issue with its name.
+Only a PlayStation 4 controller on a cable has been tried on real hardware so far; the rest follows how those controllers are known to work. If a button is in the wrong place, choose **Remap controller** in the menu. If a controller has a switch for it, X or XInput is the safest choice. A controller that isn't noticed at all: please open an issue with its name.
 
-A modern layout is set at first: A jumps, X shoots, B runs, Y puts the weapon away. **Set up buttons** in the menu changes any of this.
+A modern layout is set at first: A jumps, X shoots, B runs, Y puts the weapon away. **Remap controller** and **Remap keyboard** in the menu change any of this. Each shows what every button does now: choose a line, then press the button or key you want. If that one is already in use, the two trade places. **Back to the first layout** undoes it all. The left stick always moves too. A stick click can be used as well; the other one then opens the menu.
 
 ## Settings
 
